@@ -1,0 +1,8 @@
+.env
+*.key
+*.pfx
+*.p12
+*.pem
+*.csr
+secrets/
+*.evtx
