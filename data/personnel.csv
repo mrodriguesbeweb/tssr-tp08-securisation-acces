@@ -1,0 +1,14 @@
+prenom;nom;service;fonction;statut;date_sortie
+Claire;Martin;Direction;Directrice;actif;
+Hugo;Bernard;Direction;Assistant de direction;actif;
+Sarah;Petit;Comptabilite;Responsable comptable;actif;
+Lucas;Robert;Comptabilite;Comptable;actif;
+Emma;Richard;Comptabilite;Comptable;arrivee;
+Paul;Durand;Commercial;Commercial;parti;2026-10-30
+Julie;Dubois;Commercial;Responsable commerciale;actif;
+Nathan;Moreau;Commercial;Commercial;actif;
+Lea;Laurent;Commercial;Commercial;arrivee;
+Tom;Simon;Technique;Responsable technique;actif;
+Ines;Michel;Technique;Technicienne;actif;
+Hugo;Blanc;Technique;Technicien;actif;
+Camille;Garcia;Technique;Technicienne;parti;2026-11-27

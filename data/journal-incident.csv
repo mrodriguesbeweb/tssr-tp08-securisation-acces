@@ -1,0 +1,16 @@
+horodatage;evenement;compte;source;detail
+2026-12-11T23:40:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:41:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:42:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:43:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:44:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:45:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:46:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:47:12;4625;p.durand;192.168.50.187;Echec d'ouverture de session
+2026-12-11T23:49:03;4624;p.durand;192.168.50.187;Ouverture de session reussie (compte jamais desactive)
+2026-12-11T23:53:40;4728;p.durand;192.168.50.10;Compte ajoute au groupe GG_Comptabilite
+2026-12-12T00:02:15;4663;p.durand;192.168.50.10;Lecture du partage Comptabilite
+2026-12-12T00:19:58;4634;p.durand;192.168.50.187;Fermeture de session
+2026-12-12T08:01:22;4624;s.petit;192.168.50.101;Ouverture de session reussie
+2026-12-12T08:03:10;4625;l.robert;192.168.50.102;Echec d'ouverture de session
+2026-12-12T08:03:31;4624;l.robert;192.168.50.102;Ouverture de session reussie
